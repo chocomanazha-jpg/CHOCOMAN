@@ -1,0 +1,8 @@
+# Netlify: build runs scripts/build.mjs, which reads the catalogue from Supabase, regenerates the static pages,
+# sitemap and security headers, and writes the public files to dist/.
+[build]
+  command = "node scripts/build.mjs --dist"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"

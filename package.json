@@ -1,0 +1,17 @@
+{
+  "name": "chocoman",
+  "private": true,
+  "type": "module",
+  "description": "CHOCOMAN shop: static site + Supabase catalogue + admin page",
+  "scripts": {
+    "build": "node scripts/build.mjs --dist",
+    "build:offline": "node scripts/build.mjs --offline --dist",
+    "dev": "node scripts/dev-server.mjs 8000"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  }
+}

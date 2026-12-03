@@ -1,0 +1,2 @@
+# Product pages added after the last build are rendered by product.html in the browser.
+/product/*  /product.html  200
